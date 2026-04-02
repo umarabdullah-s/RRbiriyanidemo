@@ -1,0 +1,94 @@
+.aboutSection {
+  width: 100%;
+  background-color: #0b0b0b;
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutmain {
+  width: 90%;
+  /* max-width: 1200px; */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* gap: 60px; */
+  align-items: center;
+}
+
+.leftabout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+
+.heading h3 {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+
+.subhead h1 {
+  font-size: 42px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+
+.para p {
+  font-size: 14px;
+  color: #cfcfcf;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  max-width: 500px;
+}
+
+
+.rightabout {
+  display: flex;
+  justify-content: center;
+}
+
+.aboutimage {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 380px;
+}
+
+
+.img {
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+
+@media (max-width: 992px) {
+  .subhead h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutmain {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .subhead h1 {
+    font-size: 26px;
+  }
+
+  .aboutimage {
+    height: 300px;
+  }
+
+  .para p {
+    max-width: 100%;
+  }
+}

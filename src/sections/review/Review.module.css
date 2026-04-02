@@ -1,0 +1,87 @@
+.container {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ width: 100%;
+ margin-top: 120px;
+}
+
+.wrapper {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.title{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.title p:first-child {
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.title p:nth-child(2) {
+  font-size: 32px;
+}
+
+/* Cards Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  border: 1px solid #222;
+  padding: 20px;
+  text-align: left;
+  background: #0f0f0f;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card:hover {
+  border-color: #444;
+}
+
+/* Text */
+.text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+/* User */
+.user {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.user img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Read More */
+.more {
+  cursor: pointer;
+  color: #aaa;
+  letter-spacing: 1px;
+}
+
+.more:hover {
+  color: white;
+}

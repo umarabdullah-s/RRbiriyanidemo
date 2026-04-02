@@ -1,0 +1,14 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+/* apply background ONLY to body */
+body {
+    background-color: #121212;
+}
+html, body {
+  overflow-x: hidden;
+}

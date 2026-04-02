@@ -1,0 +1,210 @@
+.container {
+  position: relative; /* 🔥 required */
+  background-image: url("../../assets/hero/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+}
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(0, 0, 0, 0.7),  
+    rgba(0, 0, 0, 0.4),  
+    rgba(0, 0, 0, 0.2)    
+  );
+
+  z-index: 1;
+}
+.wrapper {
+   user-select: none;
+  position: relative;
+  z-index: 2;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.image{
+  border: none;
+  border-radius: 50%;
+  overflow: hidden;
+    width: 10%;
+    margin-bottom: 20px;
+}
+.image img{
+    height: 100%;
+    width:100%;
+    object-fit: scale-down;
+}
+.para1 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 300;
+  letter-spacing: 4px;
+  line-height: 1.2;
+  color: white;
+}
+
+.para2 {
+  color: #ccc;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.herobtn {
+  display: flex;
+  gap: 20px;
+}
+.contact {
+  background: #700002;
+  color: white;
+  padding: 20px 39px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+}
+
+/* hover */
+.contact:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(112, 0, 2, 0.6);
+  background: #8a0003; /* slightly brighter */
+}
+.menu {
+  color: white;
+  border: 1px solid #aaa;
+  padding: 20px 39px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  border-radius: 20px;
+}
+
+/* hover */
+.menu:hover {
+  transform: translateY(-3px) scale(1.03);
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 20px rgba(255,255,255,0.2);
+}
+.contact:active,
+.menu:active {
+  transform: scale(0.97);
+}
+.container1{
+  position: relative; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   background-image: url("../../assets/hero/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.container1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(0, 0, 0, 0.7),  
+    rgba(0, 0, 0, 0.4),  
+    rgba(0, 0, 0, 0.2)    
+  );
+
+  z-index: 1;
+}
+.wrapper1{
+  width: 80%;
+}
+.infocard {
+  padding: 40px 0px;
+  border-radius: 16px;
+  width: 25%;
+
+  /* 🌈 Glass base */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  /* ✨ Border glow */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  /* 💡 Soft shadow */
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+  gap: 25px;
+  color: #fff;
+
+  /* 🔥 Smooth animation */
+  transition: all 0.3s ease;
+}
+.infocard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+
+  background: linear-gradient(
+    120deg,
+    rgba(255,255,255,0.25),
+    rgba(255,255,255,0.05),
+    transparent
+  );
+
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.icon {
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 
+    inset 0 1px 0 rgba(255,255,255,0.2),
+    0 4px 10px rgba(0,0,0,0.3);
+}
+.infoitem {
+  display: flex;
+  align-items: flex-start;
+  gap:20px;
+}
