@@ -52,7 +52,7 @@ const Review = () => {
              data-aos="fade-up"
              data-aos-delay={index * 150} /* 🔥 automatic stagger */
            >
-             <p className={styles.text}>"{review.text}"</p>
+             <p className={styles.text}>&quot;{review.text}&quot;</p>
 
              <div className={styles.user}>
                <img src={review.img} alt={review.name} />
@@ -64,9 +64,7 @@ const Review = () => {
 
        {/* 🔥 BUTTON */}
        <div className={styles.more} data-aos="fade-up" data-aos-delay="500">
-         <p className={`${forum.className}`}>
-           READ MORE REVIEWS
-         </p>
+         <p className={`${forum.className}`}>READ MORE REVIEWS</p>
        </div>
      </div>
    </div>
