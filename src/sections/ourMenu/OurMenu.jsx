@@ -1,9 +1,9 @@
 import React from 'react'
 import styles from "./OurMenu.module.css"
-import img1 from "../../assets/ourMenu/img1.png"
-import img2 from "../../assets/ourMenu/img2.jpg"
-import img3 from "../../assets/ourMenu/img3.jpg"
-import img4 from "../../assets/ourMenu/img4.png"
+import img1 from "../../assets/ourMenu/img11.png"
+import img2 from "../../assets/ourMenu/img22.png"
+import img3 from "../../assets/ourMenu/img33.png"
+import img4 from "../../assets/ourMenu/img44.png"
 import { Forum } from "next/font/google";
 
 // ✅ move OUTSIDE component

@@ -13,8 +13,8 @@ const inter = Inter({
 const App = ({ Component, pageProps }) => {
     useEffect(() => {
     AOS.init({
-      duration: 1000, // animation speed
-      once: true,     // run only once
+      duration: 1000,
+      once: true,     
       easing: "ease-in-out",
     });
   }, []);

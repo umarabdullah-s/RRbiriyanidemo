@@ -1,14 +1,13 @@
 import React from 'react'
 import styles from "./Gallery.module.css"
-import img1 from "../../assets/gallery/img1.png"
-import img2 from "../../assets/gallery/img2.png"
-import img3 from "../../assets/gallery/img3.png"
-import img4 from "../../assets/gallery/img4.png"
-import img5 from "../../assets/gallery/img5.png"
-import img6 from "../../assets/gallery/img6.png"    
+import img1 from "../../assets/gallery/img11.jpg"
+import img2 from "../../assets/gallery/img22.jpg"
+import img3 from "../../assets/gallery/img33.jpg"
+import img4 from "../../assets/gallery/img44.jpg"
+import img5 from "../../assets/gallery/img55.jpg"
+import img6 from "../../assets/gallery/img66.JPG"    
 import { Forum } from "next/font/google";
 
-// ✅ move OUTSIDE component
 const forum = Forum({
   subsets: ["latin"],
   weight: ["400"],
