@@ -1,7 +1,6 @@
 import React from "react";
 import styles from "./Footer.module.css";
-import fb from "../../assets/footer/fb.png";
-import insta from "../../assets/footer/insta.png";
+import { FiFacebook, FiInstagram } from "react-icons/fi";
 import logo from "/public/RR_LOGO.png";
 
 const Footer = () => {
@@ -43,8 +42,8 @@ const Footer = () => {
             </div>
 
             <div className={styles.socialIcons}>
-              <img src={insta.src} alt="Instagram" />
-              <img src={fb.src} alt="Facebook" />
+              <FiInstagram className={styles.socialIcon} />
+              <FiFacebook className={styles.socialIcon} />
             </div>
           </div>
 

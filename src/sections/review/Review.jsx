@@ -1,6 +1,12 @@
 import React from 'react'
 import styles from "./Review.module.css"
+import { Forum } from "next/font/google";
 
+// ✅ move OUTSIDE component
+const forum = Forum({
+  subsets: ["latin"],
+  weight: ["400"],
+});
 const Review = () => {
     const reviewsData = [
       {
@@ -34,7 +40,7 @@ const Review = () => {
        {/* 🔥 TITLE */}
        <div className={styles.title} data-aos="fade-up">
          <p>REVIEWS</p>
-         <p>OUR CUSTOMERS LOVE US</p>
+         <p className={`${forum.className}`}>OUR CUSTOMERS LOVE US</p>
        </div>
 
        {/* 🔥 CARDS */}
@@ -58,7 +64,9 @@ const Review = () => {
 
        {/* 🔥 BUTTON */}
        <div className={styles.more} data-aos="fade-up" data-aos-delay="500">
-         <p>READ MORE REVIEWS</p>
+         <p className={`${forum.className}`}>
+           READ MORE REVIEWS
+         </p>
        </div>
      </div>
    </div>

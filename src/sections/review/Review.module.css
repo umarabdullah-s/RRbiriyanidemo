@@ -25,6 +25,8 @@
 .title p:first-child {
   letter-spacing: 3px;
   font-size: 12px;
+  color: #BFBFBF;
+
 }
 
 .title p:nth-child(2) {
@@ -78,10 +80,7 @@
 /* Read More */
 .more {
   cursor: pointer;
-  color: #aaa;
+  color:#BFBFBF;
   letter-spacing: 1px;
 }
 
-.more:hover {
-  color: white;
-}

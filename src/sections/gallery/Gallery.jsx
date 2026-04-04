@@ -6,7 +6,13 @@ import img3 from "../../assets/gallery/img3.png"
 import img4 from "../../assets/gallery/img4.png"
 import img5 from "../../assets/gallery/img5.png"
 import img6 from "../../assets/gallery/img6.png"    
+import { Forum } from "next/font/google";
 
+// ✅ move OUTSIDE component
+const forum = Forum({
+  subsets: ["latin"],
+  weight: ["400"],
+});
 
 const Gallery = () => {
   return (
@@ -15,7 +21,7 @@ const Gallery = () => {
         {/* 🔥 TITLE */}
         <div className={styles.title} data-aos="fade-up">
           <p>GALLERY</p>
-          <p>EXPLORE OUR AMBIENCE</p>
+          <p className={`${forum.className}`}>EXPLORE OUR AMBIENCE</p>
         </div>
 
         {/* 🔥 CARDS */}
@@ -81,7 +87,9 @@ const Gallery = () => {
 
         {/* 🔥 BUTTON */}
         <div className={styles.more} data-aos="fade-up" data-aos-delay="400">
-          <p>VIEW FULL GALLERY</p>
+          <p className={`${forum.className}`}>
+            VIEW FULL GALLERY
+          </p>
         </div>
       </div>
     </div>

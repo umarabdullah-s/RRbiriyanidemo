@@ -4,6 +4,13 @@ import img1 from "../../assets/ourMenu/img1.png"
 import img2 from "../../assets/ourMenu/img2.jpg"
 import img3 from "../../assets/ourMenu/img3.jpg"
 import img4 from "../../assets/ourMenu/img4.png"
+import { Forum } from "next/font/google";
+
+// ✅ move OUTSIDE component
+const forum = Forum({
+  subsets: ["latin"],
+  weight: ["400"],
+});
 
 const OurMenu = () => {
   return (
@@ -12,7 +19,7 @@ const OurMenu = () => {
         {/* 🔥 TITLE */}
         <div className={styles.title} data-aos="fade-up">
           <p>OUR MENU</p>
-          <p>EXPLORE THE DELICIOUSNESS</p>
+          <p className={`${forum.className}`}>EXPLORE THE DELICIOUSNESS</p>
         </div>
 
         {/* 🔥 CARDS */}
@@ -67,8 +74,8 @@ const OurMenu = () => {
         </div>
 
         {/* 🔥 BUTTON */}
-        <div className={styles.more} data-aos="fade-up" data-aos-delay="500">
-          <p>VIEW FULL MENU</p>
+        <div className={styles.more} data-aos="fade-up" data-aos-delay="400">
+          <p className={`${forum.className}`}>VIEW FULL MENU</p>
         </div>
       </div>
     </div>

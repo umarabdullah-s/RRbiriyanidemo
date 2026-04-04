@@ -1,7 +1,7 @@
 import React, { Fragmen,useEffect  } from "react";
 import "@/styles/global.css";
 import WebLayout from "@/layout/WebLayout";
-import { Inter, Forum } from "next/font/google";
+import { Inter} from "next/font/google";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
@@ -10,10 +10,6 @@ const inter = Inter({
   weight: ["400", "500", "600", "700"],
 });
 
-const forum = Forum({
-  subsets: ["latin"],
-  weight: ["400"],
-});
 const App = ({ Component, pageProps }) => {
     useEffect(() => {
     AOS.init({

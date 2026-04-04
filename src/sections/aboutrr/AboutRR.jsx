@@ -1,6 +1,11 @@
 import React from 'react'
 import styles from "./AboutRR.module.css"
-import img from "../../assets/RRabout/owner.png";   
+import img from "../../assets/RRabout/owner.png"; 
+import { Forum } from "next/font/google";  
+const forum = Forum({
+  subsets: ["latin"],
+  weight: ["400"],
+});
 
 const AboutRR = () => {
   return (
@@ -12,7 +17,11 @@ const AboutRR = () => {
             ABOUT SALEM RR NGL
           </p>
 
-          <p className={styles.title2} data-aos="fade-up" data-aos-delay="100">
+          <p
+            className={`${styles.title2} ${forum.className}`}
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
             CREATING A NEW WORLD <br /> OF FLAVORS
           </p>
 

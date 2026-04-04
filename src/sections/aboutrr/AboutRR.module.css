@@ -20,13 +20,12 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  color: #fff;
 }
 
 .title1 {
   font-size: 12px;
   letter-spacing: 3px;
-  color: #aaa;
+  color:#BFBFBF;
 }
 
 .title2 {
@@ -38,7 +37,8 @@
 
 .title3 p {
   font-size: 14px;
-  color: #ccc;
+  color:#BFBFBF;
+;
   line-height: 1.5;
   margin-bottom: 16px; 
   
