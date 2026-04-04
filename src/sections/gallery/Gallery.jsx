@@ -27,7 +27,7 @@ const Gallery = () => {
         {/* 🔥 CARDS */}
         <div className={styles.cards}>
           {/* Big Image */}
-          <div className={styles.card} data-aos="fade-right">
+          <div className={styles.card} data-aos="fade-up">
             <img src={img1.src} />
           </div>
 
@@ -39,14 +39,14 @@ const Gallery = () => {
           >
             <div
               className={styles.card1}
-              data-aos="zoom-in"
+              data-aos="fade-down"
               data-aos-delay="200"
             >
               <img src={img2.src} />
             </div>
             <div
               className={styles.card1}
-              data-aos="zoom-in"
+              data-aos="fade-down"
               data-aos-delay="300"
             >
               <img src={img3.src} />
@@ -61,14 +61,14 @@ const Gallery = () => {
           >
             <div
               className={styles.card1}
-              data-aos="zoom-in"
+              data-aos="fade-down"
               data-aos-delay="300"
             >
               <img src={img4.src} />
             </div>
             <div
               className={styles.card1}
-              data-aos="zoom-in"
+              data-aos="fade-down"
               data-aos-delay="400"
             >
               <img src={img5.src} />
@@ -76,20 +76,14 @@ const Gallery = () => {
           </div>
 
           {/* Big Image */}
-          <div
-            className={styles.card}
-            data-aos="fade-left"
-            data-aos-delay="300"
-          >
+          <div className={styles.card} data-aos="fade-up" data-aos-delay="300">
             <img src={img6.src} />
           </div>
         </div>
 
         {/* 🔥 BUTTON */}
         <div className={styles.more} data-aos="fade-up" data-aos-delay="400">
-          <p className={`${forum.className}`}>
-            VIEW FULL GALLERY
-          </p>
+          <p className={`${forum.className}`}>VIEW FULL GALLERY</p>
         </div>
       </div>
     </div>

@@ -8,7 +8,5 @@
 /* apply background ONLY to body */
 body {
     background-color: #121212;
-}
-html, body {
-  overflow-x: hidden;
+    max-width: 100%;
 }

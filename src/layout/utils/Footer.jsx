@@ -5,15 +5,22 @@ import logo from "/public/RR_LOGO.png";
 
 const Footer = () => {
   return (
-    <footer className={styles.footer} data-aos="fade-up">
+    <footer
+      className={styles.footer}
+      data-aos="fade-up"
+      data-aos-duration="1000"
+      data-aos-easing="ease-in-out"
+    >
       <div className={styles.footerWrapper}>
-        {/* TOP SECTION */}
+        {/* 🔥 TOP SECTION */}
         <div className={styles.footerTop}>
           {/* LEFT */}
           <div
             className={styles.footerInfo}
-            data-aos="fade-right"
+            data-aos="fade-up"
             data-aos-delay="100"
+            data-aos-duration="1000"
+            data-aos-easing="ease-in-out"
           >
             <div className={styles.infoItem}>
               <p className={styles.label}>Address</p>
@@ -50,8 +57,10 @@ const Footer = () => {
           {/* RIGHT */}
           <div
             className={styles.footerLinks}
-            data-aos="fade-left"
+            data-aos="fade-down"
             data-aos-delay="200"
+            data-aos-duration="1000"
+            data-aos-easing="ease-in-out"
           >
             <p>ABOUT</p>
             <p>MENU</p>
@@ -61,11 +70,13 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* BOTTOM */}
+        {/* 🔥 BOTTOM */}
         <div
           className={styles.footerBottom}
-          data-aos="zoom-in"
+          data-aos="fade-up"
           data-aos-delay="300"
+          data-aos-duration="1000"
+          data-aos-easing="ease-in-out"
         >
           <img src={logo.src} alt="logo" className={styles.logo} />
           <p className={styles.copy}>©2026 salemrrbiryaningl</p>
