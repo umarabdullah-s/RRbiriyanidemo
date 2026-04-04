@@ -25,8 +25,9 @@ const Footer = () => {
             <div className={styles.infoItem}>
               <p className={styles.label}>Address</p>
               <p className={styles.text}>
-                41 Monroe St New York,
-                <br /> NY 10002
+                Kattayanvillai,
+                <br /> Nagarcoil,
+                <br /> Tamil Nadu 629003
               </p>
             </div>
 

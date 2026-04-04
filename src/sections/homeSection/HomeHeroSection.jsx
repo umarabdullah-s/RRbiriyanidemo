@@ -74,8 +74,9 @@ const HomeHeroSection = () => {
                 <FiMapPin />
               </span>
               <div>
-                <p>36 Market St,</p>
-                <p>New York, NY 10002</p>
+                <p>Kattayanvillai,</p>
+                <p>Nagarcoil,</p>
+                <p> Tamil Nadu 629003</p>
               </div>
             </div>
           </div>
