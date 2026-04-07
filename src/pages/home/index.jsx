@@ -13,11 +13,12 @@ const Home = () => {
         <title>Salem RR Biryani</title>
         {/* enter seo here */}
       </Head>
-      <HomeHeroSection />
-      <AboutRR/>
-      <OurMenu/>
-      <Gallery/>
-      <Review/>
+      {/* <HomeHeroSection />
+      <AboutRR/> */}
+      <AboutRR />
+      <OurMenu />
+      <Gallery />
+      <Review />
     </Fragment>
   );
 };

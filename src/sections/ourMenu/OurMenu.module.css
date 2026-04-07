@@ -94,6 +94,254 @@
 .more {
   cursor: pointer;
   color:#BFBFBF;
-;
   letter-spacing: 1px;
+}
+@media (max-width: 576px) {
+
+  .container {
+    margin-top: 80px;
+  }
+
+  .wrapper {
+    width: 90%;
+    gap: 35px;
+  }
+
+  /* TITLE */
+  .title {
+    text-align: center;
+    gap: 10px;
+  }
+
+  .title p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  /* 🔥 CARDS → SINGLE COLUMN */
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card {
+    border: 1px solid #222;
+  }
+
+  /* IMAGE */
+  .img {
+    height: auto;
+  }
+
+  /* TEXT */
+  .paradiv {
+    padding: 12px;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .name {
+    font-size: 13px;
+  }
+
+  .desc {
+    font-size: 12px;
+  }
+
+  /* BUTTON */
+  .more {
+    text-align: center;
+    font-size: 13px;
+  }
+}
+@media (min-width: 577px) and (max-width: 768px) {
+
+  .container {
+    margin-top: 100px;
+  }
+
+  .wrapper {
+    width: 90%;
+    gap: 40px;
+  }
+
+  /* TITLE */
+  .title {
+    text-align: center;
+    gap: 12px;
+  }
+
+  .title p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 26px;
+  }
+
+  /* 🔥 CARDS → 2 PER ROW */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .card {
+    border: 1px solid #222;
+  }
+
+  /* IMAGE */
+  .img {
+    height: 250px;
+  }
+
+  /* TEXT */
+  .paradiv {
+    padding: 12px;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .name {
+    font-size: 13px;
+  }
+
+  .desc {
+    font-size: 12px;
+  }
+
+  /* BUTTON */
+  .more {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+@media (min-width: 769px) and (max-width: 992px) {
+
+  .container {
+    margin-top: 110px;
+  }
+
+  .wrapper {
+    width: 90%;
+    gap: 45px;
+  }
+
+  /* TITLE */
+  .title {
+    text-align: center;
+    gap: 12px;
+  }
+
+  .title p:first-child {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 30px;
+  }
+
+  /* 🔥 CARDS → 3 PER ROW */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .card {
+    border: 1px solid #222;
+  }
+
+  /* IMAGE */
+  .img {
+    height: 250px;
+  }
+
+  /* TEXT */
+  .paradiv {
+    padding: 14px;
+    gap: 8px;
+    text-align: left; /* looks better on larger screens */
+  }
+
+  .name {
+    font-size: 14px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  /* BUTTON */
+  .more {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+
+  .container {
+    margin-top: 115px;
+  }
+
+  .wrapper {
+    width: 90%; /* slightly narrower for better balance */
+    gap: 45px;
+  }
+
+  /* TITLE */
+  .title {
+    text-align: center;
+    gap: 12px;
+  }
+
+  .title p:first-child {
+    font-size: 12px;
+    letter-spacing: 3px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 32px; /* slightly smaller than 36px */
+  }
+
+  /* 🔥 CARDS → 4 PER ROW */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px; /* spacing between cards */
+  }
+
+  .card {
+    border: 1px solid #222;
+  }
+
+  /* IMAGE */
+  .img {
+    height: 280px;
+  }
+
+  /* TEXT */
+  .paradiv {
+    padding: 14px;
+    gap: 8px;
+    text-align: left;
+  }
+
+  .name {
+    font-size: 14px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  /* BUTTON */
+  .more {
+    text-align: center;
+    font-size: 14px;
+  }
 }

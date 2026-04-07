@@ -83,4 +83,220 @@
   color:#BFBFBF;
   letter-spacing: 1px;
 }
+@media (max-width: 576px) {
 
+  .container {
+    margin-top: 80px;
+  
+  }
+
+  .wrapper {
+    width: 90%; 
+    gap: 35px;
+  }
+
+  .title {
+    text-align: center;
+    gap: 10px;
+  }
+
+  .title p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 22px; /* smaller heading */
+    text-align: center;
+  }
+
+  /* 🔥 CARDS → SINGLE COLUMN */
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card {
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .text {
+    font-size: 13px;
+    text-align: center; /* optional (looks premium) */
+  }
+
+  .user {
+    justify-content: center; /* center user info */
+  }
+
+  .user img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .more {
+    text-align: center;
+    font-size: 13px;
+  }
+}
+@media (min-width: 577px) and (max-width: 768px) {
+
+  .container {
+    margin-top: 100px;
+  }
+
+  .wrapper {
+    width: 90%; /* not too wide */
+    gap: 40px;
+  }
+
+  .title {
+    text-align: center;
+    gap: 12px;
+  }
+
+  .title p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 26px; /* medium heading */
+    text-align: center;
+  }
+
+  /* 🔥 KEEP 2 COLUMNS */
+  .cards {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 18px;
+  }
+
+  .card {
+    padding: 18px;
+    gap: 25px;
+  }
+
+  .text {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .user {
+    margin-top: 10px;
+  }
+
+  .user img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .more {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+@media (min-width: 769px) and (max-width: 992px) {
+
+  .container {
+    margin-top: 110px;
+  }
+
+  .wrapper {
+    width: 90%; /* slightly wider than tablet */
+    gap: 45px;
+  }
+
+  .title {
+    gap: 12px;
+    text-align: center;
+  }
+
+  .title p:first-child {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 28px; /* closer to desktop */
+  }
+
+  /* 🔥 BACK TO 2 COLUMNS */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .card {
+    padding: 20px;
+    gap: 25px;
+  }
+
+  .text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .user {
+    margin-top: 10px;
+  }
+
+  .user img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .more {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+
+  .container {
+    margin-top: 115px;
+  }
+
+  .wrapper {
+    width: 75%; /* slightly narrower than full desktop */
+    gap: 45px;
+  }
+
+  .title {
+    gap: 12px;
+  }
+
+  .title p:first-child {
+    font-size: 12px;
+    letter-spacing: 3px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 30px; /* slightly smaller than 32px */
+  }
+
+  /* 🔥 KEEP 2 COLUMNS */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px; /* slightly tighter */
+  }
+
+  .card {
+    padding: 20px;
+    gap: 25px;
+  }
+
+  .text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .user img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .more {
+    font-size: 14px;
+  }
+}

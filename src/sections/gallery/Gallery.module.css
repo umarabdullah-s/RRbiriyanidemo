@@ -82,3 +82,157 @@
   color:#BFBFBF;
   letter-spacing: 1px;
 }
+@media (max-width: 576px) {
+
+  .container {
+    margin-top: 80px;
+  }
+
+  .wrapper {
+    width: 90%;
+    gap: 35px;
+  }
+
+  .title {
+    text-align: center;
+    gap: 10px;
+  }
+
+  .title p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  /* 🔥 STACK ALL CARDS */
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  /* Bigger height for better mobile look */
+  .card {
+    height: auto;
+  }
+
+  /* 🔥 SPLIT CARDS → STACK INSIDE */
+  .active {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 10px;
+  }
+
+  .card1 {
+    height: 180px;
+  }
+
+  .more {
+    text-align: center;
+    font-size: 13px;
+  }
+}
+@media (min-width: 577px) and (max-width: 768px) {
+
+  .container {
+    margin-top: 100px;
+  }
+
+  .wrapper {
+    width: 90%;
+    gap: 40px;
+  }
+
+  .title {
+    text-align: center;
+    gap: 12px;
+  }
+
+  .title p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 26px;
+  }
+
+  /* 🔥 KEEP 2 COLUMNS BUT MORE SPACE */
+  .cards {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+  }
+
+  .card {
+    height: auto; /* slightly smaller than desktop */
+  }
+
+  /* 🔥 SPLIT CARDS → STACK INSIDE (better UX) */
+  .active {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 10px;
+  }
+
+  .card1 {
+    height: 336px;
+  }
+
+  .more {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+
+  .container {
+    margin-top: 110px;
+  }
+
+  .wrapper {
+    width: 85%; /* slightly tighter than full width */
+    gap: 45px;
+  }
+
+  .title {
+    gap: 12px;
+    text-align: center;
+  }
+
+  .title p:first-child {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .title p:nth-child(2) {
+    font-size: 28px;
+  }
+
+  /* 🔥 KEEP 2 COLUMN GRID */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .card {
+    height: 260px; /* slightly reduced */
+  }
+
+  /* 🔥 KEEP SPLIT (SIDE-BY-SIDE) */
+  .active {
+    grid-template-columns: repeat(2, 1fr);
+    height: 260px;
+  }
+
+  .card1 {
+    height: 100%;
+  }
+
+  .more {
+    font-size: 14px;
+    text-align: center;
+  }
+}

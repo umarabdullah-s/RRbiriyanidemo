@@ -6,9 +6,9 @@ import Footer from './utils/Footer'
 const WebLayout = ({children}) => {
   return (
     <Fragment>
-        <Header />
+        {/* <Header /> */}
         {children}
-        <Footer />
+        {/* <Footer /> */}
     </Fragment>
   )
 }

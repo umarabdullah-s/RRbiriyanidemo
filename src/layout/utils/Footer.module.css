@@ -92,3 +92,163 @@ margin-bottom: 50px;
   font-size: 13px;
    color: #BFBFBF;
 }
+/* 🔥 MOBILE (≤576px) */
+@media (max-width: 576px) {
+  .footerTop {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center; /* ✅ center text */
+  }
+
+  .footerInfo {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    justify-items: center; /* ✅ center items */
+  }
+
+  .infoItem {
+    align-items: center; /* ✅ center content inside */
+  }
+
+  .footerLinks {
+    margin-bottom: 30px;
+    grid-template-columns: 1fr 1fr 1fr; /* single column for perfect center */
+    gap: 12px;
+    height: 130px;
+    text-align: center; /* ✅ center links */
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center; /* ✅ center text */
+  }
+
+  .socialIcons {
+    justify-content: center; /* ✅ center icons */
+    margin-bottom: 20px;
+  }
+
+  .logo {
+    width: 60px;
+  }
+
+  .copy {
+    font-size: 12px;
+  }
+
+  .footer {
+    margin-top: 80px;
+    margin-bottom: 30px;
+  }
+}
+/* 🔥 TABLET (577px – 768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+  .footerTop {
+    grid-template-columns: 1fr; /* stack like mobile */
+    gap: 50px;
+    text-align: center;
+  }
+
+  .footerInfo {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns (better than 1) */
+    gap: 30px 40px;
+    justify-items: center;
+  }
+
+  .infoItem {
+    align-items: center;
+  }
+
+  .footerLinks {
+    grid-template-columns: repeat(3, 1fr); /* keep 3 but centered */
+    justify-items: center;
+    text-align: center;
+    height: auto;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .socialIcons {
+    justify-content: center;
+    margin-bottom: 25px;
+  }
+
+  .logo {
+    width: 65px;
+  }
+
+  .footer {
+    margin-top: 100px;
+    margin-bottom: 40px;
+  }
+}
+/* 🔥 SMALL LAPTOP (769px – 992px) */
+@media (min-width: 769px) and (max-width: 992px) {
+  .footerTop {
+    grid-template-columns: 1.5fr 1fr; /* slightly tighter than desktop */
+    gap: 50px;
+  }
+
+  .footerInfo {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 40px; /* reduce spacing */
+  }
+
+  .footerLinks {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns looks better here */
+    gap: 15px;
+  }
+
+  .footerBottom {
+    margin-top: 25px;
+  }
+
+  .logo {
+    width: 65px;
+  }
+
+  .footer {
+    margin-top: 100px;
+    margin-bottom: 40px;
+  }
+}
+/* 🔥 LARGE DEVICES (993px – 1200px) */
+@media (min-width: 993px) and (max-width: 1200px) {
+  .footerTop {
+    grid-template-columns: 2fr 1fr; /* same as desktop */
+    gap: 60px; /* slightly reduced from 80px */
+  }
+
+  .footerInfo {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 50px; /* tighter spacing */
+  }
+
+  .footerLinks {
+    grid-template-columns: repeat(3, 1fr); /* keep full layout */
+    gap: 10px;
+    height: auto;
+  }
+
+  .footerBottom {
+    margin-top: 25px;
+  }
+
+  .logo {
+    width: 68px;
+  }
+
+  .footer {
+    margin-top: 110px;
+    margin-bottom: 45px;
+  }
+}
