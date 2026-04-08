@@ -12,7 +12,7 @@ const AboutRR = () => {
     <div className={styles.container}>
       <div className={styles.wrapper}>
         {/* 🔥 LEFT CONTENT */}
-        <div className={styles.left} data-aos="fade-right">
+        <div className={styles.left} data-aos="fade-up">
           <p className={styles.title1} data-aos="fade-up">
             ABOUT SALEM RR NGL
           </p>
@@ -53,7 +53,7 @@ const AboutRR = () => {
         </div>
 
         {/* 🔥 RIGHT IMAGE */}
-        <div className={styles.right} data-aos="fade-left" data-aos-delay="300">
+        <div className={styles.right} data-aos="fade-up" data-aos-delay="300">
           <img src={img.src} alt="about" />
         </div>
       </div>

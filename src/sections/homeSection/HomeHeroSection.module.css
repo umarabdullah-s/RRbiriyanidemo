@@ -1,5 +1,5 @@
 .container {
-  position: relative; /* 🔥 required */
+  position: relative;
   background-image: url("../../assets/hero/hero.png");
   background-size: cover;
   background-position: center;
@@ -206,4 +206,268 @@
   display: flex;
   align-items: flex-start;
   gap:20px;
+}
+@media (max-width: 576px) {
+  /* HERO SECTION */
+  .wrapper {
+   
+    width: 90%;
+  }
+
+  .hero {
+    gap: 15px;
+  }
+
+  .image {
+    width: 30%; /* 🔥 bigger logo */
+    margin-bottom: 10px;
+  }
+
+  .para1 {
+    font-size: 28px; /* 🔥 reduce big heading */
+    letter-spacing: 2px;
+  }
+
+  .para2 {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+
+  /* 🔥 BUTTON STACK */
+  .herobtn {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .contact,
+  .menu {
+    width: 70%;
+    text-align: center;
+    padding: 14px 20px;
+    font-size: 11px;
+  }
+
+  /* INFO CARD SECTION */
+  .wrapper1 {
+    width: 90%;
+  }
+
+  .infocard {
+    width: 100%; /* 🔥 full width */
+    padding: 25px 15px;
+    gap: 20px;
+  }
+
+  .infoitem {
+    gap: 15px;
+  }
+
+  .icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .infoitem p {
+    font-size: 12px;
+  }
+}
+@media (min-width: 577px) and (max-width: 768px) {
+
+  /* HERO SECTION */
+  .wrapper {
+    width: 85%;
+  }
+
+  .hero {
+    gap: 18px;
+  }
+
+  .image {
+    width: 22%; /* 🔥 medium logo */
+    margin-bottom: 15px;
+  }
+
+  .para1 {
+    font-size: 36px; /* 🔥 bigger than mobile */
+    letter-spacing: 3px;
+  }
+
+  .para2 {
+    font-size: 13px;
+    padding: 0 20px;
+  }
+
+  /* 🔥 BUTTON STACK (still better for tablet) */
+  .herobtn {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .contact,
+  .menu {
+    width: 60%;
+    text-align: center;
+    padding: 16px 25px;
+    font-size: 12px;
+  }
+
+  /* INFO SECTION */
+  .wrapper1 {
+    width: 85%;
+  }
+
+  .infocard {
+    width: 60%; /* 🔥 not full, not small */
+    margin: auto;
+    padding: 30px 20px;
+    gap: 22px;
+  }
+
+  .infoitem {
+    gap: 18px;
+  }
+
+  .icon {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .infoitem p {
+    font-size: 13px;
+  }
+}
+@media (min-width: 769px) and (max-width: 992px) {
+
+  /* HERO SECTION */
+  .wrapper {
+    width: 80%;
+  }
+
+  .hero {
+    gap: 20px;
+  }
+
+  .image {
+    width: 15%; /* 🔥 balanced logo */
+    margin-bottom: 15px;
+  }
+
+  .para1 {
+    font-size: 42px; /* 🔥 near desktop */
+    letter-spacing: 3px;
+  }
+
+  .para2 {
+    font-size: 14px;
+    padding: 0 30px;
+  }
+
+  /* 🔥 BUTTON SIDE BY SIDE */
+  .herobtn {
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .contact,
+  .menu {
+    width: auto;
+    padding: 18px 30px;
+    font-size: 12px;
+  }
+
+  /* INFO SECTION */
+  .wrapper1 {
+    width: 80%;
+  }
+
+  .infocard {
+    width: 40%; /* 🔥 centered card */
+    padding: 35px 25px;
+    gap: 24px;
+  }
+
+  .infoitem {
+    gap: 20px;
+  }
+
+  .icon {
+    width: 44px;
+    height: 44px;
+    font-size: 21px;
+  }
+
+  .infoitem p {
+    font-size: 14px;
+  }
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+
+  /* HERO SECTION */
+  .wrapper {
+    width: 75%; /* 🔥 slightly tighter */
+  }
+
+  .hero {
+    gap: 22px;
+  }
+
+  .image {
+    width: 12%; /* 🔥 close to desktop */
+    margin-bottom: 20px;
+  }
+
+  .para1 {
+    font-size: 46px; /* 🔥 near full size */
+    letter-spacing: 4px;
+  }
+
+  .para2 {
+    font-size: 14px;
+    padding: 0 40px;
+  }
+
+  /* 🔥 BUTTON INLINE */
+  .herobtn {
+    flex-direction: row;
+    gap: 25px;
+    justify-content: center;
+  }
+
+  .contact,
+  .menu {
+    padding: 20px 35px;
+    font-size: 12px;
+  }
+
+  /* INFO SECTION */
+  .wrapper1 {
+    width: 75%;
+  }
+
+  .infocard {
+    width: 40%; /* 🔥 compact centered card */
+    padding: 40px 30px;
+    gap: 25px;
+  }
+
+  .infoitem {
+    gap: 22px;
+  }
+
+  .icon {
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+  }
+
+  .infoitem p {
+    font-size: 14px;
+  }
 }

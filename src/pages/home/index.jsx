@@ -13,8 +13,7 @@ const Home = () => {
         <title>Salem RR Biryani</title>
         {/* enter seo here */}
       </Head>
-      {/* <HomeHeroSection />
-      <AboutRR/> */}
+      <HomeHeroSection />
       <AboutRR />
       <OurMenu />
       <Gallery />

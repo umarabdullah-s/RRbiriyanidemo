@@ -1,16 +1,17 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import styles from "./Header.module.css";
-import { FiPhone, FiStar } from "react-icons/fi";
+import { FiPhone, FiStar, FiMenu, FiX } from "react-icons/fi";
 
 const Header = () => {
+  const [open, setOpen] = useState(false);
+
   return (
-    <div
-      className={styles.container}
-      data-aos="fade-down"
-      data-aos-duration="1000"
-    >
+    <div className={styles.container}>
       <div className={styles.wrapper}>
-        <div className={styles.num} data-aos="fade-right" data-aos-delay="200">
+        {/* LEFT - PHONE */}
+        <div className={styles.num}>
           <p>
             <span className={styles.icon}>
               <FiPhone />
@@ -19,24 +20,45 @@ const Header = () => {
           </p>
         </div>
 
-        <div
-          className={styles.navitems}
-          data-aos="fade-up"
-          data-aos-delay="400"
-        >
+        {/* CENTER NAV (DESKTOP) */}
+        <div className={styles.navitems}>
           <p>ABOUT</p>
           <p>MENU</p>
           <p>CONTACT</p>
         </div>
 
-        <div className={styles.rate} data-aos="fade-left" data-aos-delay="600">
-          <p>
-            <span className={styles.icon}>
-              <FiStar />
-            </span>
-            Rate Us
-          </p>
+        {/* RIGHT */}
+        <div className={styles.rightSection}>
+          {/* RATE (HIDE IN MOBILE) */}
+          <div className={styles.rate}>
+            <p>
+              <span className={styles.icon}>
+                <FiStar />
+              </span>
+              Rate Us
+            </p>
+          </div>
+
+          {/* HAMBURGER (MOBILE ONLY) */}
+          <div className={styles.menuIcon} onClick={() => setOpen(!open)}>
+            {open ? <FiX /> : <FiMenu />}
+          </div>
         </div>
+      </div>
+
+      {/* MOBILE DROPDOWN */}
+      <div className={`${styles.mobileMenu} ${open ? styles.show : ""}`}>
+        <p>ABOUT</p>
+        <p>MENU</p>
+        <p>CONTACT</p>
+
+        {/* ADD THIS */}
+        <p className={styles.mobileRate}>
+          <span className={styles.icon}>
+            <FiStar />
+          </span>
+          Rate Us
+        </p>
       </div>
     </div>
   );
